@@ -1,3 +1,4 @@
+<!-- SPDX-FileCopyrightText: Waffuru AI, Inc. -->
 # homebrew-tap
 Homebrew tap repository
 
